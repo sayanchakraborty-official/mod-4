@@ -4,8 +4,6 @@ hello_world.dashboard:
     _controller: '\Drupal\hello_world\Controller\HelloWorldController::dashboard'
     _title: "Hello World!!"
   requirements:
-    _permission: 'access the custom page'
-    _role: 'administrator+editor'
     _custom_access: '\Drupal\hello_world\Access\CampaignAccessCheck::access'
 
 hello_world.campeign:

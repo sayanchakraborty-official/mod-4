@@ -8,10 +8,10 @@
 namespace Drupal\hello_world\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
-use Symfony\Component\DependencyInjection\ContainerInterface;
 use Drupal\Core\Extension\ModuleHandlerInterface;
 use Drupal\hello_world\Service\PrintService;
 use Drupal\Core\Session\AccountProxyInterface;
+use Symfony\Component\DependencyInjection\Attribute\Autowire;
 
 /**
  * Controller for the Hello World dashboard.
@@ -48,23 +48,13 @@ class HelloWorldController extends ControllerBase {
      */
     public function __construct(
         ModuleHandlerInterface $module_handler,
+        #[Autowire(service: 'hello_world.print_service')]
         PrintService $printService,
         AccountProxyInterface $current_user
     ) {
         $this->moduleHandler = $module_handler;
         $this->printService = $printService;
         $this->currentUser = $current_user;
-    }
-
-    /**
-     * {@inheritDoc}
-     */
-    public static function create(ContainerInterface $container) {
-        return new static(
-            $container->get('module_handler'),
-            $container->get('hello_world.print_service'),
-            $container->get('current_user')
-        );
     }
     /**
      * Displays the dashboard with an alterable welcome message.
@@ -75,7 +65,6 @@ class HelloWorldController extends ControllerBase {
     public function dashboard() {
         $name = $this->currentUser->getDisplayName();
         $message = $this->printService->hello($name);
-        // $this->moduleHandler->alter('hello_world_message', $message);
 
         $build = [
             '#markup' => $message
@@ -83,6 +72,12 @@ class HelloWorldController extends ControllerBase {
 
         return $build;
     }
+
+    /**
+     * Displays the value in passed in the parameter
+     *
+     * @return void
+     */
 
     public function campeign($value){
         return [
