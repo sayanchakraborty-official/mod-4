@@ -34,15 +34,6 @@ class MyForm extends FormBase {
         $this->emailValidator = $email_validator;
     }
 
-    /**
-     * {@inheritdoc}
-     */
-    #[Override]
-    public static function create(ContainerInterface $container): static {
-        return new static(
-            $container->get('email.validator')
-        );
-    }
 
     /**
      * {@inheritdoc}
