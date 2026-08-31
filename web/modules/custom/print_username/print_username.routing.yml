@@ -1,0 +1,7 @@
+print_username.showUserName:
+  path: '/username'
+  defaults:
+    _controller: '\Drupal\print_username\Controller\PrintUserName::getName'
+    _title: '<h3>Welcome</h3>'
+  requirements:
+    _permission: 'view user name'

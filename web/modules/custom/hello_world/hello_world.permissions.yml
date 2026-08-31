@@ -1,0 +1,6 @@
+view hello world:
+  title: 'View hello world'
+  description: 'Shows users the dashboard page'
+access the custom page:
+  title: 'Access the custom page'
+  description: 'Allow users to access the custom page.'

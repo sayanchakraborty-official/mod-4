@@ -1,0 +1,6 @@
+name: My form
+type: module
+core_version_requirement: ^10 || ^11
+description: 'Custom form by Sayan'
+package: 'RSVP List'
+configure: myform.admin_settings
