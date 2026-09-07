@@ -1,10 +1,4 @@
 <?php
-
-/**
- * @file
- * Interface for Print Service
- */
-
 namespace Drupal\hello_world\Service;
 
 interface PrintServiceInterface{

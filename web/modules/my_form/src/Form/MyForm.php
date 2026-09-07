@@ -9,8 +9,7 @@ namespace Drupal\my_form\Form;
 
 use Drupal\Core\Form\FormBase;
 use Drupal\Core\Form\FormStateInterface;
-use Drupal\Component\Utility\EmailValidatorInterface;
-use Symfony\Component\DependencyInjection\ContainerInterface;
+use Drupal\Component\Utility\EmailValidator;
 use Override;
 
 class MyForm extends FormBase {
@@ -20,7 +19,7 @@ class MyForm extends FormBase {
      *
      * @var \Drupal\Component\Utility\EmailValidatorInterface
      */
-    protected EmailValidatorInterface $emailValidator;
+    protected EmailValidator $emailValidator;
 
     /**
      * Constructs the form.
@@ -29,11 +28,10 @@ class MyForm extends FormBase {
      *   The email validator service.
      */
     public function __construct(
-        EmailValidatorInterface $email_validator
+        EmailValidator $email_validator
     ) {
         $this->emailValidator = $email_validator;
     }
-
 
     /**
      * {@inheritdoc}

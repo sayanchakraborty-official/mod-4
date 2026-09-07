@@ -26,6 +26,6 @@ class CampaignAccessCheck {
         }
 
         // Explicitly deny access for all other users.
-        return AccessResult::forbidden();
+        return AccessResult::neutral();
     }
 }

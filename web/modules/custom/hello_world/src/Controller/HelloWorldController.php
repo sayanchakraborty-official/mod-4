@@ -1,11 +1,13 @@
 <?php
 
+namespace Drupal\hello_world\Controller;
+
+
 /**
  * @file
  * Implements HelloWorldController
  */
 
-namespace Drupal\hello_world\Controller;
 
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Extension\ModuleHandlerInterface;

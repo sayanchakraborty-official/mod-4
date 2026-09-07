@@ -1,16 +1,16 @@
 hello_world.dashboard:
-  path: '/hello-world'
-  defaults: 
+  path: "/custom-welcome-page"
+  defaults:
     _controller: '\Drupal\hello_world\Controller\HelloWorldController::dashboard'
     _title: "Hello World!!"
   requirements:
-    _custom_access: '\Drupal\hello_world\Access\CampaignAccessCheck::access'
+    _permission: "access control"
 
 hello_world.campeign:
-  path: '/campeign/value/{value}'
+  path: "/campeign/value/{value}"
   defaults:
     _controller: '\Drupal\hello_world\Controller\HelloWorldController::campeign'
-    _title: 'Campeign Value'
+    _title: "Campeign Value"
   requirements:
-    _permission: 'access control'
+    _permission: "access control"
     value: '\d+'
