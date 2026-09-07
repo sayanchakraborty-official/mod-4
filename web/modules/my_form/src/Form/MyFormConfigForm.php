@@ -2,7 +2,7 @@
 
 /**
  * @file
- * Implement Config form
+ * Contains \Drupal\my_form\Form\MyFormConfigForm.
  */
 
 namespace Drupal\my_form\Form;
@@ -11,37 +11,48 @@ use Drupal\Core\Form\ConfigFormBase;
 use Drupal\Core\Form\FormStateInterface;
 use Override;
 
+/**
+ * Defines a configuration form for managing administrative settings.
+ *
+ * This form allows administrators to set a global fallback name and configure 
+ * which gender choices are rendered on public registration forms.
+ */
 class MyFormConfigForm extends ConfigFormBase {
+    
     /**
-     * Schema Variable
+     * The name of the configuration schema object.
+     * 
+     * @var string
      */
     const CONFIG = 'my_form.schema';
 
     /**
-     * {@inheritDoc}
+     * {@inheritdoc}
      */
     #[Override]
-    public function getFormId() {
+    public function getFormId(): string {
         return 'my_form_settings';
     }
 
     /** 
-     * {@inheritDoc}
+     * {@inheritdoc}
      */
     #[Override]
-    protected function getEditableConfigNames() {
+    protected function getEditableConfigNames(): array {
         return [
             static::CONFIG
         ];
     }
 
     /**
-     * {@inheritDoc}
+     * {@inheritdoc}
      */
     #[Override]
-    public function buildForm(array $form, FormStateInterface $form_state) {
+    public function buildForm(array $form, FormStateInterface $form_state): array {
+        // Fetch mutable configuration properties.
         $config = $this->config(static::CONFIG);
 
+        // Fallback text input field.
         $form['default_name'] = [
             '#type' => 'textfield',
             '#title' => $this->t('Default Full Name'),
@@ -50,6 +61,7 @@ class MyFormConfigForm extends ConfigFormBase {
             '#size' => 50,
         ];
 
+        // Multi-select option toggles for registration logic.
         $form['allowed_gender_options'] = [
             '#type' => 'checkboxes',
             '#title' => $this->t('Enabled Gender Radio Options'),
@@ -59,7 +71,6 @@ class MyFormConfigForm extends ConfigFormBase {
                 'Female' => $this->t('Female'),
                 'Others' => $this->t('Others'),
             ],
-            // Filter out unchecked entries from the array representation
             '#default_value' => $config->get('allowed_gender_options') ?? ['Male', 'Female', 'Others'],
         ];
 
@@ -67,12 +78,14 @@ class MyFormConfigForm extends ConfigFormBase {
     }
 
     /**
-     *{@inheritDoc}
+     * {@inheritdoc}
      */
     #[Override]
-    public function submitForm(array &$form, FormStateInterface $form_state) {
+    public function submitForm(array &$form, FormStateInterface $form_state): void {
+        // Persist administrative inputs to the active schema repository.
         $this->config(static::CONFIG)
             ->set('default_name', $form_state->getValue('default_name'))
+            // Strip out unselected array indices before storage.
             ->set('allowed_gender_options', array_filter($form_state->getValue('allowed_gender_options')))
             ->save();
 
