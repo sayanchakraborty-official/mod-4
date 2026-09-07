@@ -2,24 +2,19 @@
 
 namespace Drupal\hello_world\Controller;
 
-
 /**
  * @file
  * Implements HelloWorldController
  */
-
-
 use Drupal\Core\Controller\ControllerBase;
 use Drupal\Core\Extension\ModuleHandlerInterface;
 use Drupal\hello_world\Service\PrintService;
 use Drupal\Core\Session\AccountProxyInterface;
 use Symfony\Component\DependencyInjection\Attribute\Autowire;
-
 /**
  * Controller for the Hello World dashboard.
  */
 class HelloWorldController extends ControllerBase {
-
     /**
      * The module handler service 
      * @var \Drupal\Core\Extension\ModuleHandlerInterface
@@ -38,7 +33,6 @@ class HelloWorldController extends ControllerBase {
      * @var \Drupal\Core\Session\AccountProxyInterface
      */
     protected $currentUser;
-
 
     /**
      * Hello world controller 
@@ -80,7 +74,6 @@ class HelloWorldController extends ControllerBase {
      *
      * @return void
      */
-
     public function campeign($value){
         return [
             '#markup' => '<h3>Your value is </h3> ' .$value 
