@@ -1,0 +1,5 @@
+name: Example
+description: 'Manages example configuration.'
+package: Example
+type: module
+core_version_requirement: ^9 || ^10 || ^11

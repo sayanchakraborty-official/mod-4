@@ -10,8 +10,8 @@ use Drupal\Core\StringTranslation\TranslatableMarkup;
 
 /**
  * Plugin implementation of the 'rgb_color_picker' widget.
- * 
- * Provides an HTML5 native color picker element for choosing 
+ *
+ * Provides an HTML5 native color picker element for choosing
  * and saving hexadecimal RGB color values.
  */
 #[FieldWidget(
@@ -21,23 +21,24 @@ use Drupal\Core\StringTranslation\TranslatableMarkup;
 )]
 class RgbColorPickerWidget extends WidgetBase {
 
-    /**
-     * {@inheritdoc}
-     */
-    public function formElement(
-        FieldItemListInterface $items,
-        $delta,
-        array $element,
-        array &$form,
-        FormStateInterface $form_state
-    ) {
-        // Define a native color input element, defaulting to black if no value is set.
-        $element['value'] = [
-            '#type' => 'color',
-            '#title' => $this->t('Color Picker'),
-            '#default_value' => $items[$delta]->value ?? '#000000',
-        ];
+  /**
+   * {@inheritdoc}
+   */
+  public function formElement(
+    FieldItemListInterface $items,
+    $delta,
+    array $element,
+    array &$form,
+    FormStateInterface $form_state,
+  ) {
+    // Define a native color input element, defaulting to black if no value is set.
+    $element['value'] = [
+      '#type' => 'color',
+      '#title' => $this->t('Color Picker'),
+      '#default_value' => $items[$delta]->value ?? '#000000',
+    ];
 
-        return $element;
-    }
+    return $element;
+  }
+
 }

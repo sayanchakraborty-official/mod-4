@@ -1,0 +1,19 @@
+uuid: a8136241-4d13-459a-b48b-7b7503e752dd
+langcode: en
+status: true
+dependencies:
+  module:
+    - hello_world
+    - node
+id: node.field_colors
+field_name: field_colors
+entity_type: node
+type: rgb_color
+settings: {  }
+module: hello_world
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

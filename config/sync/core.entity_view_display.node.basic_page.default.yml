@@ -4,8 +4,10 @@ status: true
 dependencies:
   config:
     - field.field.node.basic_page.field_body
+    - field.field.node.basic_page.field_colors
     - node.type.basic_page
   module:
+    - hello_world
     - user
 id: node.basic_page.default
 targetEntityType: node
@@ -18,6 +20,13 @@ content:
     settings: {  }
     third_party_settings: {  }
     weight: 101
+    region: content
+  field_colors:
+    type: rgb_background_formatter
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 102
     region: content
   links:
     settings: {  }
