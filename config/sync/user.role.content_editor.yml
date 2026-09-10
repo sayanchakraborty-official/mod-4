@@ -7,6 +7,7 @@ dependencies:
   module:
     - contextual
     - file
+    - hello_world
     - node
     - path
     - system
@@ -22,6 +23,7 @@ permissions:
   - 'access content overview'
   - 'access contextual links'
   - 'access files overview'
+  - 'access the custom page'
   - 'administer url aliases'
   - 'create terms in tags'
   - 'create url aliases'

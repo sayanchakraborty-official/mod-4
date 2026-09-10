@@ -1,0 +1,16 @@
+myform.form:
+  path: '/myForm'
+  defaults:
+    _form: '\Drupal\my_form\Form\MyForm'
+    _title: 'My Custom Form'
+  requirements:
+    _permission: 'access content'
+
+
+my_form.admin_settings:
+  path: '/admin/config/my_form'
+  defaults:
+    _form: '\Drupal\my_form\Form\MyFormConfigForm'
+    _title: 'my_form configuration screen'
+  requirements:
+    _permission: 'administer site configuration'

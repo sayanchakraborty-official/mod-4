@@ -1,0 +1,31 @@
+uuid: fcf9a8ff-9258-49a8-a7ec-59203428894d
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.movie.field_body
+    - field.field.node.movie.field_image
+    - field.field.node.movie.field_movie_price
+    - node.type.movie
+  module:
+    - user
+id: node.movie.default
+targetEntityType: node
+bundle: movie
+mode: default
+content:
+  field_body:
+    type: basic_string
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 101
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 100
+    region: content
+hidden:
+  field_image: true
+  field_movie_price: true

@@ -1,0 +1,9 @@
+view hello world:
+  title: 'View hello world'
+  description: 'Shows users the dashboard page'
+access the custom page:
+  title: 'Access the custom page'
+  description: 'Allow users to access the custom page.'
+view rgb color field:
+  title: 'View RGB color field'
+  description: 'Allow users to view the RGB color field.'

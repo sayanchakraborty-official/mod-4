@@ -16,6 +16,8 @@ module:
   custom_content_modifier: 0
   datetime: 0
   dblog: 0
+  devel: 0
+  devel_generate: 0
   dynamic_page_cache: 0
   editor: 0
   field: 0
@@ -31,6 +33,7 @@ module:
   mailsystem: 0
   menu_link_content: 0
   menu_ui: 0
+  movie_manager: 0
   my_form: 0
   mysql: 0
   node: 0

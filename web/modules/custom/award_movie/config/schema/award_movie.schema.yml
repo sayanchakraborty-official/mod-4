@@ -1,0 +1,16 @@
+award_movie.award_movie.*:
+  type: config_entity
+  label: Award movie
+  mapping:
+    id:
+      type: string
+      label: ID
+    label:
+      type: label
+      label: Label
+    year:
+      type: integer
+      label: 'Year'
+    movie:
+      type: string
+      label: 'Movie'

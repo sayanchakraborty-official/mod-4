@@ -1,0 +1,12 @@
+my_form.schema:
+  type: config_object
+  label: 'My Config Form'
+  mapping: 
+    default_name:
+      type: string
+      label: 'Default Name'
+    allowed_gender_options:
+      type: sequence
+      label: 'Allowed Genders'
+      sequence:
+        type: string

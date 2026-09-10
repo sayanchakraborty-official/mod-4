@@ -5,6 +5,7 @@
 # Place local settings in settings.local.php
 /web/sites/*/settings.local.php
 /web/sites/*/services*.yml
+/web/sites/deployment.services.yml
 !/web/sites/*/services.yml
 
 # Ignore paths that contain user-generated content.
@@ -54,3 +55,5 @@
 
 # Ignore node_modules
 node_modules/
+
+phpcs.xml

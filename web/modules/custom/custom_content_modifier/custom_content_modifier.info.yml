@@ -1,0 +1,7 @@
+name: Custom Content Modifier
+type: module
+description: "Implement hooks to change content"
+core_version_requirement: ^10 || ^11
+package: Custom
+dependency: 
+  - hello_world

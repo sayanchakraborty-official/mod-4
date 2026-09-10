@@ -1,0 +1,16 @@
+uuid: 067533bd-e0b6-489b-8f74-4289d4773832
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - movie_manager
+_core:
+  default_config_hash: Qqd7w6cnoB-BGiFLyoK6-SZDLn905Ih4LyO0FmG2r9k
+name: Movie
+type: movie
+description: 'Content type for movies.'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

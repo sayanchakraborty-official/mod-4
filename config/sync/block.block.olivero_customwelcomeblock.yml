@@ -1,0 +1,25 @@
+uuid: a53355b5-6896-4585-b88b-53995aed7e84
+langcode: en
+status: true
+dependencies:
+  module:
+    - hello_world
+    - system
+  theme:
+    - olivero
+id: olivero_customwelcomeblock
+theme: olivero
+region: highlighted
+weight: 0
+provider: null
+plugin: custom_welcome_block
+settings:
+  id: custom_welcome_block
+  label: 'Custom Welcome Block'
+  label_display: visible
+  provider: hello_world
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /custom-welcome-page

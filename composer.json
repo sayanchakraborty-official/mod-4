@@ -21,6 +21,7 @@
         "drupal/core-project-message": "^11.4",
         "drupal/core-recipe-unpack": "^11.4",
         "drupal/core-recommended": "^11.4",
+        "drupal/devel": "^5.5",
         "drupal/mailsystem": "^4.5",
         "drush/drush": "^13.7"
     },
@@ -102,5 +103,9 @@
                 "      composer remove drupal/core-project-message"
             ]
         }
+    },
+    "require-dev": {
+        "drupal/coder": "^8.3",
+        "squizlabs/php_codesniffer": "^3.13.6"
     }
 }
