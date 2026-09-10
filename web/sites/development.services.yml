@@ -28,3 +28,4 @@ services:
       - '@logger.channel.config_schema'
     tags:
       - { name: event_subscriber }
+ 

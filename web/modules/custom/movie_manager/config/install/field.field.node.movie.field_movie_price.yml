@@ -10,7 +10,7 @@ field_name: field_movie_price
 entity_type: node
 bundle: movie
 label: 'Movie Price'
-description: ''
+description: 'Price Field for Movie Content Type'
 required: false
 translatable: false
 default_value: {  }

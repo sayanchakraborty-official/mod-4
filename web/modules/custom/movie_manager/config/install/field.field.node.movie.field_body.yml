@@ -10,7 +10,7 @@ field_name: field_body
 entity_type: node
 bundle: movie
 label: body
-description: ''
+description: 'Resuses the field_body of Node Content Entity Type'
 required: false
 translatable: false
 default_value: {  }
