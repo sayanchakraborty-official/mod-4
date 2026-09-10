@@ -1,0 +1,5 @@
+name: 'Award Movie'
+type: module
+description: 'Store the year and movie information as configuration'
+package: Custom
+core_version_requirement: ^10 || ^11
