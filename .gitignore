@@ -20,6 +20,8 @@
 /web/libraries/
 /web/private/scripts/quicksilver
 
+/web/sites/default/themes
+
 
 # Generally you should only ignore the root vendor directory. It's important
 # that core/assets/vendor and any other vendor directories within contrib or
@@ -57,3 +59,7 @@
 node_modules/
 
 phpcs.xml
+setup.sh
+/tasks
+/tasks/*
+grumphp.yml

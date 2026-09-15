@@ -1,0 +1,4 @@
+administer movie budget:
+  title: 'Administer movie budget'
+  description: 'Configure the budget-friendly amount for movies.'
+  restrict access: true

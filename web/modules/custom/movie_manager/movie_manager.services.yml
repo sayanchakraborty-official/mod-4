@@ -1,0 +1,7 @@
+services:
+  movie_manager.event_subscriber:
+    class: Drupal\movie_manager\EventSubscriber\MovieBudgetSubscriber
+    arguments:
+      - "@config.factory"
+    tags:
+      - { name: event_subscriber }

@@ -1,0 +1,6 @@
+movie_manager.movie_budget:
+  title: Movie Budget Settings
+  description: Checks Budget with Movie price
+  parent: system.admin
+  route_name: movie_manager.movie_budget
+  weight: 10
