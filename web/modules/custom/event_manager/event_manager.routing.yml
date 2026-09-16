@@ -1,0 +1,15 @@
+event_manager.dashboard:
+  path: '/events/dashboard'
+  defaults:
+    _controller: '\Drupal\event_manager\Controller\EventDashboardController::dashboard'
+    _title: 'Event Dashboard'
+  requirements:
+    _permission: 'access content'
+
+event_manager.taxonomy_term_search:
+  path: '/event-manager/taxonomy-term-search'
+  defaults:
+    _title: 'Taxonomy Term Search'
+    _form: 'Drupal\event_manager\Form\TaxonomyTermSearchForm'
+  requirements:
+    _permission: 'access content'
