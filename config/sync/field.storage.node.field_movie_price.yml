@@ -1,0 +1,25 @@
+uuid: 49e49847-980f-491f-ba67-8a6984d450f9
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+  enforced:
+    module:
+      - movie_manager
+_core:
+  default_config_hash: iWtSH_3q9ZKeTp8BI7Ei5GiSysXS-VF1aFOtpYQFXpQ
+id: node.field_movie_price
+field_name: field_movie_price
+entity_type: node
+type: decimal
+settings:
+  precision: 10
+  scale: 2
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

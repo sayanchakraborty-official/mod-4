@@ -1,0 +1,5 @@
+name: 'Event Manager'
+type: module
+description: 'Shows events counts yearly , quaterly , types'
+package: Custom
+core_version_requirement: ^10 || ^11

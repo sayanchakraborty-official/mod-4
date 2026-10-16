@@ -1,0 +1,8 @@
+# Schema for the configuration files of the my_theme theme.
+my_theme.settings:
+  type: theme_settings
+  label: 'my_theme settings'
+  mapping:
+    example:
+      type: string
+      label: Example

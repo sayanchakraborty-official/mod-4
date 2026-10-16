@@ -1,0 +1,9 @@
+name: 'movie_manager'
+type: module
+description: 'Provides a Movie content type.'
+package: Custom
+core_version_requirement: ^10 || ^11
+dependencies:
+  - drupal:node
+  - drupal:image
+  - drupal:file

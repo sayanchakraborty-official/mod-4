@@ -4,8 +4,10 @@ status: true
 dependencies:
   config:
     - field.field.node.basic_page.field_body
+    - field.field.node.basic_page.field_colors
     - node.type.basic_page
   module:
+    - hello_world
     - path
 id: node.basic_page.default
 targetEntityType: node
@@ -25,6 +27,12 @@ content:
     settings:
       rows: 5
       placeholder: ''
+    third_party_settings: {  }
+  field_colors:
+    type: rgb_color_picker
+    weight: 122
+    region: content
+    settings: {  }
     third_party_settings: {  }
   path:
     type: path

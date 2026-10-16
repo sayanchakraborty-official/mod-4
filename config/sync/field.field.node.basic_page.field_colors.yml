@@ -1,0 +1,21 @@
+uuid: 26977e66-0532-46d0-acf1-b9d4e0fa64f1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_colors
+    - node.type.basic_page
+  module:
+    - hello_world
+id: node.basic_page.field_colors
+field_name: field_colors
+entity_type: node
+bundle: basic_page
+label: Colors
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: rgb_color

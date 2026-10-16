@@ -1,0 +1,5 @@
+services:
+  event_manager.statistics:
+    class: Drupal\event_manager\Service\EventStatistics
+    arguments:
+      - '@database'

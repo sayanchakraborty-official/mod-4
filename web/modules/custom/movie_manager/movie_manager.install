@@ -1,0 +1,38 @@
+<?php
+
+/**
+ * @file
+ * Installation and uninstallation hooks for the Movie Manager module.
+ */
+
+/**
+ * Implements hook_uninstall().
+ */
+function movie_manager_uninstall() {
+  // 1. Get the path to this module's config/install directory.
+  $module_handler = \Drupal::service('module_handler');
+  $module_path = $module_handler->getModule('movie_manager')->getPath();
+  $config_dir = $module_path . '/config/install';
+
+  // Exit early if the configuration directory does not exist or isn't accessible.
+  if (!is_dir($config_dir)) {
+    return;
+  }
+
+  // 2. Scan the directory for all YAML configuration files.
+  $files = \Drupal::service('file_system')->scanDirectory($config_dir, '/\.yml$/');
+
+  if (empty($files)) {
+    return;
+  }
+
+  // 3. Loop through and delete each configuration object from the active storage.
+  $config_factory = \Drupal::configFactory();
+
+  foreach ($files as $file) {
+    // $file->name extracts the configuration name (e.g., 'node.type.movie' from 'node.type.movie.yml')
+    $config_name = $file->name;
+    // Completely remove the configuration from the active site database.
+    $config_factory->getEditable($config_name)->delete();
+  }
+}

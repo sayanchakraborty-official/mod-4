@@ -1,0 +1,5 @@
+name: Hello world
+type: module
+description: 'Renders Hello world'
+package: Custom
+core_version_requirement: ^9 || ^10 || ^11

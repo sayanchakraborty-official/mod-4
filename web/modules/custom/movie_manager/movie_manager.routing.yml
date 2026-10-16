@@ -1,0 +1,7 @@
+movie_manager.movie_budget:
+  path: '/admin/config/content/movie-budget'
+  defaults:
+    _title: 'Movie Budget Settings'
+    _form: 'Drupal\movie_manager\Form\MovieBudgetForm'
+  requirements:
+    _permission: 'administer movie budget'
